@@ -1,0 +1,17 @@
+{
+  "name": "winter-bridgecraft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Keep the centers of paper letters from falling out. Type a word, check the loose pieces, add bridges and take away a print-sized SVG.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/bridgecraft/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/bridgecraft/stencil.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py bridgecraft"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
